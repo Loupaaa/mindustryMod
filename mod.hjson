@@ -8,9 +8,9 @@ name: "example-java-mod"
 author: "You"
 
 #the fully qualified main class of the mod
-main: "example.ExampleJavaMod"
+main: "Loupa.frontSkT"
 
-#the mod description as seen in the mod dialog
+#the mod description as seen in the mod
 description: "A Mindustry Java mod template."
 
 #the mod version
